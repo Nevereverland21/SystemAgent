@@ -1,0 +1,37 @@
+# ## Visual Studio / .NET Framework ##
+
+# Carpetas de paquetes y dependencias
+packages/
+
+# Archivos y carpetas de Build
+[Bb]in/
+[Oo]bj/
+/build/
+/dist/
+/artifacts/
+
+# Archivos de configuración de usuario y temporales de Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Archivos de configuración local y secretos
+# NUNCA subir archivos con contraseñas o datos sensibles.
+Local.config
+secrets.json
+appsettings.Development.json
+
+# Archivos de Test
+*.Test.dll
+/TestResults
+
+# Archivos de sistema operativo y editores
+[Tt]humbs.db
+.DS_Store
+
+# Archivos de Log, temporales y backups
+*.log
+*.tmp
+*.bak

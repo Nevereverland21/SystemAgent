@@ -1,0 +1,4 @@
+<appSettings>
+	<add key="ApiGatewayUrl" value="URL_DEL_API_GATEWAY_DE_AWS" />
+	<add key="ApiKey" value="TU_API_KEY_SECRETA_AQUI" />
+</appSettings>
